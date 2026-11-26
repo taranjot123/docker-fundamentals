@@ -1,0 +1,95 @@
+1. What is a Docker image?
+A. A template used to create a container
+B. A running container
+C. A computer
+
+Answer: A. A template used to create a container
+
+Why? Docker uses an image to create a container.
+2. Which command downloads a Docker image?
+A. docker stop
+B. docker pull
+C. docker rm
+
+Answer: B. docker pull
+
+Why? docker pull downloads an image.
+3. Which command shows running containers?
+A. docker ps
+B. docker images
+C. docker build
+
+Answer: A. docker ps
+
+Why? docker ps lists containers that are currently running.
+4. What happens when you stop a container?
+A. The container is deleted
+B. The container stops running but still exists
+C. The image is deleted
+
+Answer: B. The container stops running but still exists
+
+Why? You can start the same container again later.
+5. What does FROM do in a Dockerfile?
+A. Chooses the starting image
+B. Starts a container
+C. Deletes an image
+
+Answer: A. Chooses the starting image
+
+Why? FROM tells Docker which image to use as the starting point.
+6. In this command, what is 8081?
+docker run -p 8081:80 nginx
+A. The container name
+B. The host port
+C. The image name
+
+Answer: B. The host port
+
+Why? The first number is the port on your computer. The second
+number is the port inside the container.
+7. Does EXPOSE 80 automatically make port 80 available on your computer?
+A. Yes
+B. No
+
+Answer: B. No
+
+Why? You normally use -p when starting the container to publish a
+port.
+8. Why do we use a Docker volume?
+A. To save data
+B. To stop a container
+C. To download an image
+
+Answer: A. To save data
+
+Why? A volume keeps data even if the container is removed.
+9. What does a Docker network help containers do?
+A. Communicate with each other
+B. Create images
+C. Delete files
+
+Answer: A. Communicate with each other
+
+Why? Containers on the same Docker network can communicate with one
+another.
+10. Which command shows all containers, including stopped ones?
+A. docker ps
+B. docker ps -a
+C. docker pull
+
+Answer: B. docker ps -a
+
+Why? The -a option shows both running and stopped containers.
+Answer Key
+  Question   Answer
+  1          A
+2          B
+3          A
+4          B
+5          A
+6          B
+7          B
+8          A
+9          A
+10         B
